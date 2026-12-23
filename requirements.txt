@@ -1,9 +1,9 @@
 # Runtime dependencies
 PySide2==5.15.2; sys_platform == "win32"
 PySide6==6.5.3; sys_platform != "win32"
-py7zr==0.20.8
+py7zr==1.1.4
 rarfile==4.2
 vdf==3.4
 
 # Build dependency
-pyinstaller==5.13.2
+pyinstaller==6.22.3
