@@ -456,7 +456,7 @@ jobs:
       - name: Install git-cliff
         uses: taiki-e/install-action@v2
         with:
-          tool: git-cliff@2.13.0
+          tool: git-cliff@2.14.2
 
       - name: Generate release notes for current tag
         run: git cliff --current --output RELEASE_NOTES.md
