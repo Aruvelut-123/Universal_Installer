@@ -36,7 +36,7 @@ env:
 jobs:
   build_windows:
     name: Build for Windows (x86)
-    runs-on: windows-2022
+    runs-on: windows-2025
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup-python-cache
@@ -96,7 +96,7 @@ jobs:
 
   build_windows_uninstaller:
     name: Build uninstaller for Windows (x86)
-    runs-on: windows-2022
+    runs-on: windows-2025
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup-python-cache
@@ -156,7 +156,7 @@ jobs:
 
   build_linux:
     name: Build for Linux (i686 binary)
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
       - name: Restore i686 PyInstaller cache
@@ -197,7 +197,7 @@ jobs:
           path: ./main.bin
   build_linux_uninstaller:
     name: Build uninstaller for Linux (i686)
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
       - name: Restore i686 PyInstaller cache
