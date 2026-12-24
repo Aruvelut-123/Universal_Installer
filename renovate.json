@@ -11,15 +11,8 @@
       "groupName": "python dependencies"
     },
     {
-      "description": "CI builds with Python 3.8.10 (32-bit) on Windows 2022. rarfile 4.4+, py7zr 1.x and PySide6 6.6+ require Python >= 3.10 and cannot be installed.",
+      "description": "CI builds with Python 3.8.10 (32-bit). rarfile 4.4+, py7zr 1.x and PySide6 6.6+ require Python >= 3.10, so no update from these pins is installable — disable them entirely rather than relying on Renovate's major/minor classification.",
       "matchPackageNames": ["rarfile", "py7zr", "PySide6"],
-      "matchUpdateTypes": ["major"],
-      "enabled": false
-    },
-    {
-      "description": "py7zr 0.22.0 is the last release supporting Python 3.8; newer minors dropped it.",
-      "matchPackageNames": ["py7zr"],
-      "matchUpdateTypes": ["minor"],
       "enabled": false
     },
     {
