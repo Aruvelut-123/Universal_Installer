@@ -9,6 +9,32 @@
     {
       "matchManagers": ["pip_requirements"],
       "groupName": "python dependencies"
+    },
+    {
+      "description": "CI builds with Python 3.8.10 (32-bit) on Windows 2022. rarfile 4.4+, py7zr 1.x and PySide6 6.6+ require Python >= 3.10 and cannot be installed.",
+      "matchPackageNames": ["rarfile", "py7zr", "PySide6"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    },
+    {
+      "description": "py7zr 0.22.0 is the last release supporting Python 3.8; newer minors dropped it.",
+      "matchPackageNames": ["py7zr"],
+      "matchUpdateTypes": ["minor"],
+      "enabled": false
+    },
+    {
+      "description": "Runner image majors (ubuntu 22.04 to 26.04, windows 2022 to 2025) change the OS and break prebuilt Python 3.8 x86 dependencies.",
+      "matchManagers": ["github-actions"],
+      "matchPackageNames": ["/ubuntu/", "/windows/"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    },
+    {
+      "description": "actions/setup-python v7 is tied to the newer runner images; keep v6 for the 32-bit Python 3.8 toolchain.",
+      "matchManagers": ["github-actions"],
+      "matchPackageNames": ["actions/setup-python"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
     }
   ],
   "prHourlyLimit": 5
