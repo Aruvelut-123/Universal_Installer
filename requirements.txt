@@ -6,4 +6,4 @@ rarfile==4.2
 vdf==3.4
 
 # Build dependency
-pyinstaller==5.13.2
+pyinstaller==6.22.3
